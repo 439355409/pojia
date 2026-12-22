@@ -18,7 +18,7 @@ WorkBuddy、Qoder、Devin、ZCode、DeepSeek Harness 全覆盖，开关即破甲
 
 <img width="262" height="355" alt="image" src="https://github.com/user-attachments/assets/5ee2b0be-0050-4d03-9967-08130138c182" />
 
-QQ群：611015037
+QQ群：611015037（群满）、加2群：1095912366
 点击链接加入群聊【ai破甲交流群】：https://qm.qq.com/q/9EZNGr8k8M
 
 扫码或搜索进群下载最新破甲公益版，不要问能做哪些自己测。群内优先第一时间更新。
